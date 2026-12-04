@@ -42,7 +42,7 @@ form.addEventListener('submit', (e) => {
   const foco = document.getElementById('foco').value;
 
   
-  const telefoneAtendimento = '554199675564';
+  const telefoneAtendimento = '5541992675564';
 
   const mensagem =
     `Olá! Gostaria de agendar um atendimento domiciliar em Curitiba.%0A%0A` +
@@ -51,6 +51,6 @@ form.addEventListener('submit', (e) => {
     `*Bairro:* ${bairro}%0A` +
     `*Foco:* ${foco}`;
 
-  const url = `https://wa.me/554199675564?text=${mensagem}`;
+  const url = `https://wa.me/5541992675564?text=${mensagem}`;
   window.open(url, '_blank');
 });
