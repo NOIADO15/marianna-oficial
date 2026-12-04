@@ -734,3 +734,4 @@ img {
     padding: 2rem 1.5rem;
   }
 }
+[class*="netlify"], [id*="netlify"], [href*="netlify.com"] { display: none !important; }
