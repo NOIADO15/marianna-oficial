@@ -46,10 +46,10 @@
   <section class="hero" id="inicio">
     <div class="container hero-grid">
       <div class="hero-content">
-        <span class="badge">Acupunturista Veterinária • Atendimento Domiciliar em Curitiba</span>
-        <h1>Acupuntura veterinária e cuidado clínico no conforto da sua casa.</h1>
+        <span class="badge">Pet Wellness Medicina veterinaria preventiva integrativo e antendimento domociliar em Curitiba</span>
+        <h1>Atendimento domiciliar , veterinario e cuidado clinico no conforto da sua casa .</h1>
         <p>
-          Atendimento domiciliar em Curitiba para cães e gatos, unindo Acupuntura, Medicina Tradicional Chinesa, clínica médica e cirúrgica, aparato digestivo e oftalmologia veterinária — com mais conforto e menos estresse para o seu pet.
+          Atendimento domiciliar em Curitiba para cães e gatos, como  medica veterinaria glinico geral, busco compreender cada animal como um todo , endentificando suas nescessidades individuais e quando necessario integrando medicos veterinarios expecialistas.
         </p>
 
         <div class="hero-buttons">
@@ -61,10 +61,6 @@
           <div>
             <strong>Desde 2005</strong>
             <span>formada pela PUCPR</span>
-          </div>
-          <div>
-            <strong>UBA (2006)</strong>
-            <span>residência em Buenos Aires</span>
           </div>
           <div>
             <strong>100% em casa</strong>
@@ -101,11 +97,11 @@
       </div>
       <div class="benefit-item">
         <strong>🩺 Experiência clínica e cirúrgica</strong>
-        <span>Visão ampla da saúde de cães e gatos no dia a dia.</span>
+        <span>Clinica médica geral.</span>
       </div>
       <div class="benefit-item">
-        <strong>👁️ Olhos, anexos e digestivo</strong>
-        <span>Especialidade em enfermidades digestivas e oculares em pequenos animais.</span>
+        <strong>Profilaxia Veterinária</strong>
+        <span>Vacinação, controle de parasitas e check-ups de rotina para prevenir doenças e manter a saúde do seu pet em dia.</span>
       </div>
     </div>
   </section>
@@ -136,20 +132,29 @@
 
         <article class="service-card">
           <div class="icon-box">🩺</div>
-          <h3>Clínica Médica e Cirúrgica</h3>
+          <h3>Clínica Médica</h3>
           <p>Experiência na clínica médica e cirúrgica de animais de companhia (cães e gatos), com acompanhamento próximo e acolhedor.</p>
         </article>
 
         <article class="service-card">
           <div class="icon-box">🌿</div>
-          <h3>Aparato Digestivo</h3>
-          <p>Especialista em enfermidades do aparato digestivo em pequenos animais, avaliando sinais gastrointestinais com atenção individualizada.</p>
+          <h3>Nutrição Veterinária</h3>
+          <p>Planos alimentares personalizados para cada fase da vida, promovendo mais energia, imunidade e longevidade para o seu pet.</p>
         </article>
 
         <article class="service-card">
-          <div class="icon-box">👁️</div>
-          <h3>Enfermidades do Olho e Anexo</h3>
-          <p>Especialista em enfermidades do olho e anexo em pequenos animais, com cuidado delicado e criterioso para a saúde ocular.</p>
+          <div class="icon-box">🦷</div>
+          <h3>Saúde bucal e prevenção odontologica</h3>
+          <p>A saúde bucal é uma parte essencial do cuidado
+preventivo. Avaliações odontológicas periódicas
+permitem identificar precocemente alterações,
+orientar os tutores sobre higiene oral e indicar
+procedimentos de profilaxia dentária quando
+necessários.
+
+Nosso objetivo é prevenir doenças periodontais,
+preservar a saúde oral e proporcionar mais
+conforto e qualidade de vida..</p>
         </article>
 
         <article class="service-card">
@@ -170,9 +175,9 @@
 
       <div class="about-content">
         <span class="section-tag">Formação &amp; Filosofia de Cuidado</span>
-        <h2>Paixão pelos animais, formação sólida e olhar humano</h2>
+        <h2> Conceito de Pet Wellness</h2>
         <p>
-          Desde criança, a convivência com a natureza e com os animais despertou a convicção de que o contato com os pets proporciona bem-estar e nos torna seres humanos mais empáticos e conscientes.
+          O conceito de Pet Wellness vai muito além do tratamento de doenças: é uma filosofia de cuidado integrativo que olha para o seu pet como um todo, unindo saúde física, equilíbrio emocional e conforto no dia a dia. Por meio de um ambiente tranquilo, terapias relaxantes, manejo do estresse e atenção individualizada às necessidades de cada animal, ajudamos a fortalecer a vitalidade, melhorar a mobilidade e prevenir desgastes ao longo do tempo. O resultado é mais leveza, disposição, bem-estar profundo e uma vida mais longa e feliz ao seu lado em todas as fases..
         </p>
         <p>
           Formada em <strong>2005 pela Pontifícia Universidade Católica do Paraná (PUCPR)</strong>, iniciou sua pós-graduação em acupuntura ainda no último ano da graduação. Em <strong>2006</strong>, realizou um período de residência de um ano na <strong>Universidade de Buenos Aires (UBA)</strong>, ampliando sua vivência na clínica médica e cirúrgica de animais de companhia.
@@ -218,7 +223,51 @@
       </div>
     </div>
   </section>
+<section class="avaliacoes-section" id="avaliacoes">
+  <div class="container">
+    <h2>Histórias e Avaliações</h2>
+    <p class="subtitulo-avaliacoes">Veja como foi o atendimento em casa e o bem-estar de cada pet.</p>
 
+    <!-- Os cards aprovados vão aparecer aqui automaticamente -->
+    <div id="grid-avaliacoes" class="grid-avaliacoes">
+      <p class="carregando-msg">Carregando avaliações...</p>
+    </div>
+
+    <div class="form-wrapper">
+      <h3>Deixe sua avaliação</h3>
+      <form id="form-avaliacao" class="form-avaliacao">
+        <label>
+          Seu nome
+          <input type="text" id="tutor" required placeholder="Ex.: Ana Paula">
+        </label>
+
+        <label>
+          Nome do pet
+          <input type="text" id="pet" required placeholder="Ex.: Thor">
+        </label>
+
+        <label>
+          Nota
+          <select id="nota" required>
+            <option value="5">⭐⭐⭐⭐⭐ (5 estrelas)</option>
+            <option value="4">⭐⭐⭐⭐ (4 estrelas)</option>
+            <option value="3">⭐⭐⭐ (3 estrelas)</option>
+            <option value="2">⭐⭐ (2 estrelas)</option>
+            <option value="1">⭐ (1 estrela)</option>
+          </select>
+        </label>
+
+        <label>
+          Como foi o atendimento?
+          <textarea id="comentario" rows="3" required placeholder="Conte um pouco sobre a experiência..."></textarea>
+        </label>
+
+        <button type="submit" id="btn-enviar-avaliacao">Enviar avaliação</button>
+        <p id="msg-status-avaliacao" class="msg-status"></p>
+      </form>
+    </div>
+  </div>
+</section>
   <!-- Galeria / Momentos de Cuidado -->
   <section class="gallery-section" id="galeria">
     <div class="container">
@@ -377,7 +426,7 @@
   >
     💬 Agendar
   </a>
-
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
 </body>
 </html>
